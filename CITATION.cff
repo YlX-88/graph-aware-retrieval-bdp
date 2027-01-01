@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying ECIR 2027 paper when using this software."
+title: "Privacy-Preserving Graph-Aware Retrieval with Strong Bayesian Differential Privacy"
+type: software
+authors:
+  - family-names: Xie
+    given-names: Yulong
+    orcid: "https://orcid.org/0009-0003-1736-9787"
+  - family-names: Zhong
+    given-names: Hao
+  - family-names: Ge
+    given-names: Jingyu
+license: BSD-3-Clause
+preferred-citation:
+  type: conference-paper
+  title: "Privacy-Preserving Graph-Aware Retrieval with Strong Bayesian Differential Privacy"
+  authors:
+    - family-names: Xie
+      given-names: Yulong
+    - family-names: Zhong
+      given-names: Hao
+    - family-names: Ge
+      given-names: Jingyu
+  collection-title: "European Conference on Information Retrieval (ECIR)"
+  year: 2027

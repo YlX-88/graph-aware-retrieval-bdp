@@ -1,0 +1,7 @@
+dataset,tau,operation,repeats,median_us,k,unit
+MuSiQue,0.01,deterministic_topk,5000,146.5365,100,microseconds
+MuSiQue,0.01,normalize_pl_topk,5000,535.4215,100,microseconds
+HotpotQA,0.005,deterministic_topk,5000,94.5735,100,microseconds
+HotpotQA,0.005,normalize_pl_topk,5000,311.929,100,microseconds
+2Wiki,0.02,deterministic_topk,5000,59.992000000000004,100,microseconds
+2Wiki,0.02,normalize_pl_topk,5000,200.0275,100,microseconds

@@ -1,0 +1,16 @@
+{
+  "epsilon_rule": ">=",
+  "files": {
+    "counts.csv": "1253c7b9965de8bf335804bbfef70a642ce6e723532ef05897ea43a588c28416",
+    "degree.csv": "82acdd003f1e35c1268dbf219258d08c2451a66518f0f079b8c7c144db9106fc",
+    "overhead.csv": "6223967ee25654b0dc987ccf5de518d86bdaeec3af07b0c02aecb410df21b6fc",
+    "query_histogram.csv": "5748a1f5711226c2741c26cc8ab2231f5c4f9032df0d999950706194b3b61dbf",
+    "query_summary.csv": "10953f34f10e12ef3f094c0fb27002fa398ed4b190ea6113afa758ec5858e87f",
+    "semantic.csv": "3d36cf08a79ce4bb7ba6c3030ef252757c5c24bc37eeac8ccce0694caa0dabca",
+    "temperature_utility.csv": "95db57914bfe587bf59819a407711a30c32ee71a80c983f77519014942c2fb23",
+    "utility.csv": "c3bb0737a667003197053a6059fa7fcf222ef54c0db76f31ba3f10415f5227aa"
+  },
+  "hotpot_main": "corrected task 0 plus original tasks 1 to 99",
+  "ordered_k": 100,
+  "version": "camera-ready-B"
+}

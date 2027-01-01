@@ -1,0 +1,5 @@
+* text=auto
+# Preserve the exact bytes verified by rankprivacy.bank and rankprivacy.report.
+/results/** -text
+*.py text eol=lf
+*.md text eol=lf

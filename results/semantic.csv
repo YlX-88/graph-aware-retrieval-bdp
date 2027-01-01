@@ -1,0 +1,4 @@
+dataset,scope,group,group_pairs,group_paths,mean
+2Wiki,gold_relevant,reverse,38,3800,0.4066478587660671
+MuSiQue,gold_relevant,reverse,22,2200,0.4777476888851293
+HotpotQA,gold_relevant,reverse,26,2600,0.45287771505447505
